@@ -1,8 +1,8 @@
 # First Contact: Unknown Mind
 
-**Status:** In development  
-**Genre:** Cinematic interactive fiction  
-**Studio:** Stewardship Studio / 看护者工作室
+- **Status:** In development
+- **Genre:** Cinematic interactive fiction
+- **Studio:** Stewardship Studio / 看护者工作室
 
 ![First Contact: Unknown Mind gameplay](assets/screenshot-01.png)
 

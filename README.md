@@ -16,7 +16,7 @@ A cinematic contact narrative about oath, interpretation and responsibility. The
 
 - Not yet publicly released · naming and demo boundary being finalized
 - Development update
-- ICS game hub: <https://ics-studies.org/en/games>
+- ICS game portfolio: <https://github.com/ics-studies/stewardship-studio>
 
 ## Release boundary
 

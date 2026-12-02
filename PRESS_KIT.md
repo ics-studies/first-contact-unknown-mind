@@ -2,7 +2,7 @@
 
 **Genre:** Cinematic interactive fiction  
 **Studio:** Stewardship Studio  
-**Status:** In development
+**Status:** Free Aster vertical slice available
 
 ## Short description
 
@@ -10,7 +10,7 @@ The signal has not repeated. It has not stopped. The one authorized is you.
 
 ## Longer description
 
-A cinematic contact narrative about oath, interpretation and responsibility. The default build is local. An optional OpenAI-compatible connection exists only when a player explicitly configures it. No public commercial download is offered yet.
+A cinematic contact narrative about oath, interpretation and responsibility. This public vertical slice follows one subject, Aster, through an eight-exchange offline contact. The other minds and commercial edition are not included.
 
 ## Assets
 

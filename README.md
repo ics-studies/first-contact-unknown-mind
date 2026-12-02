@@ -1,6 +1,6 @@
 # First Contact: Unknown Mind
 
-- **Status:** In development
+- **Status:** Free Aster vertical slice available
 - **Genre:** Cinematic interactive fiction
 - **Studio:** Stewardship Studio / 看护者工作室
 
@@ -10,12 +10,12 @@
 
 The signal has not repeated. It has not stopped. The one authorized is you.
 
-A cinematic contact narrative about oath, interpretation and responsibility. The default build is local. An optional OpenAI-compatible connection exists only when a player explicitly configures it. No public commercial download is offered yet.
+A cinematic contact narrative about oath, interpretation and responsibility. This public vertical slice follows one subject, Aster, through an eight-exchange offline contact. The other minds and commercial edition are not included.
 
 ## Availability
 
-- Not yet publicly released · naming and demo boundary being finalized
-- Development update
+- One mind · eight exchanges · 5-10 minutes · offline
+- [Download the free Aster vertical slice](https://github.com/ics-studies/first-contact-unknown-mind/releases/tag/v0.1.0-demo.1)
 - ICS game portfolio: <https://github.com/ics-studies/stewardship-studio>
 
 ## Release boundary
